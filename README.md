@@ -1,0 +1,2 @@
+# pixel-match-playwright
+VRT
